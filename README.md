@@ -46,6 +46,16 @@ and unknown future property types without losing the rest of the scene.
 The interface is deliberately view-only. There are no property editors,
 script consoles, publish buttons, or prompts to modify the source map.
 
+## Screenshots
+
+| Perspective fit | Orthographic top view |
+| --- | --- |
+| ![Perspective view of the test map](docs/screenshots/perspective.png) | ![Orthographic top view of the test map](docs/screenshots/top-view.png) |
+
+| Saved camera view | Wireframe mode |
+| --- | --- |
+| ![Saved camera view of the test map](docs/screenshots/saved-camera.png) | ![Wireframe view of the test map](docs/screenshots/wireframe.png) |
+
 ## Important rendering limitation
 
 Roblox `.rbxl`/`.rbxm` files usually store MeshPart and texture references as
